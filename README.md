@@ -1,6 +1,6 @@
 # Hi, I'm Kelvin 👋
 
-📍 **Kuala Lumpur** | 📱 **Senior mobile engineer** | 🚀 **16 apps on the App Store, building since 2016**
+📍 **Kuala Lumpur** | 📱 **Senior mobile engineer** | 🚀 **15+ apps on the App Store, building since 2016**
 
 Product Engineer | Senior Software Engineer (iOS, React Native, KMP) at MOVE | From idea to release
 
