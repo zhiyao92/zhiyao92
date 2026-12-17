@@ -1,6 +1,6 @@
 # Hi, I'm Kelvin 👋
 
-📍 **Kuala Lumpur** | 📱 **Senior mobile engineer** | 🚀 **More than a dozen apps shipped since 2016**
+📍 **Kuala Lumpur** | 📱 **Senior mobile engineer** | 🚀 **16 apps on the App Store, building since 2016**
 
 Product Engineer | Senior Software Engineer (iOS, React Native, KMP) at MOVE | From idea to release
 
@@ -33,11 +33,25 @@ Small, focused fixes to open-source projects. Newest first.
 ## Current projects
 
 ### My apps
-- 🗣️ **[Beam](https://apps.apple.com/my/app/beam-learn-thai-speak-it/id6480093061)** - Thai practice
-- 💰 **[Provision](https://apps.apple.com/my/app/provision-finance-calculator/id1538554089)** - finance calculators
-- 🃏 **[Tessera](https://apps.apple.com/my/app/tessera-cards-to-wallet/id6805912317)** - scan a card, make an Apple Wallet pass
-- 🍽️ **[DishSpin](https://apps.apple.com/my/app/dishspin-what-to-eat-wheel/id6760835509)** - decide what to eat with a wheel
-- 📦 **[Squooshy](https://apps.apple.com/my/app/squooshy-file-compressor/id6814318537)** - make photos, videos and PDFs smaller
+
+| App | Platform | What it does |
+|---|---|---|
+| [Atmosphere: Living Weather](https://apps.apple.com/my/app/id6824222692) | iOS | weather made easy to glance at |
+| [Cengal](https://apps.apple.com/my/app/id6825283068) | Mac | a native Firestore workspace |
+| [Squooshy](https://apps.apple.com/my/app/id6814318537) | iOS | make photos, videos and PDFs smaller |
+| [Earnings](https://apps.apple.com/my/app/id6805533312) | iOS | check AdMob and AdSense earnings |
+| [Tessera](https://apps.apple.com/my/app/id6805912317) | iOS | turn a card into an Apple Wallet pass |
+| [Deploy Studio](https://apps.apple.com/my/app/id6806610127) | iOS | manage App Store releases from your phone |
+| [Bondify](https://apps.apple.com/my/app/id6761910667) | iOS | better conversations for couples and family |
+| [DishSpin](https://apps.apple.com/my/app/id6760835509) | iOS | decide what to eat with a wheel |
+| [Beam](https://apps.apple.com/my/app/id6480093061) | iOS | learn Thai and practise speaking it |
+| [Provision](https://apps.apple.com/my/app/id1538554089) | iOS | finance calculators |
+| [InstantMessage](https://apps.apple.com/my/app/id1540915370) | iOS | chat without saving a contact |
+| [LDS Quotes](https://apps.apple.com/my/app/id1506121689) | iOS | daily inspiration |
+| [Malaysia Pocket](https://apps.apple.com/my/app/id1504421248) | iOS | practical Malaysian guides |
+| [LDS Priesthood](https://apps.apple.com/my/app/id1502509285) | iOS & Android | ordinance instructions and prayers |
+| [LDS Conferences](https://apps.apple.com/my/app/id1483787977) | iOS | read and search General Conference talks |
+| [Explore Polynesia](https://apps.apple.com/my/app/id1319106943) | iOS | guide to six Polynesian villages |
 
 ### Open source work
 - Small fixes across iOS, Android and React Native projects
