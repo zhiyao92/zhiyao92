@@ -1,11 +1,21 @@
 # Hi, I'm Kelvin
 
-Senior mobile engineer in Kuala Lumpur. I build iOS and React Native apps, and ship my own on the side.
+**Product Engineer | Senior Software Engineer (iOS, React Native, KMP) at MOVE | From idea to release**
 
-- **Day job:** Senior Software Engineer at AirAsia MOVE (iOS, Android, React Native)
-- **My own apps:** 15 on the App Store today, 120,000+ downloads across 25 shipped since 2016
+I'm a mobile engineer in Kuala Lumpur. I've shipped apps professionally since 2018 and built my own since 2016.
+
+- **Day job:** chat and social features inside the AirAsia MOVE super-app, across native iOS, React Native and Kotlin Multiplatform, plus releases
+- **My own apps:** more than a dozen live on the App Store, 120,000+ downloads across the portfolio since 2016 (Kelvapp)
 - **I work with:** Swift, SwiftUI, Combine, React Native, TypeScript, Kotlin Multiplatform
 - **I care about:** fast builds, simple architecture, and releases that don't surprise anyone
+
+## Open source
+
+Small, tested fixes to libraries I use in my own apps.
+
+| Project | What I changed | Status |
+|---|---|---|
+| [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pull/8325) | Fix paywall content being clipped below a non-hero header | In review |
 
 ## Apps
 
