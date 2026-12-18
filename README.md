@@ -26,6 +26,7 @@ Small, focused fixes to open-source projects. Newest first.
 
 | Project | What I changed | Status |
 |---|---|---|
+| [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pull/8327) | Stop a crash when reading broken App Store receipts | In review |
 | [stripe/stripe-react-native](https://github.com/stripe/stripe-react-native/pull/2893) | Android 3D Secure `nextButton` styling now applies to the Next button | In review |
 | [openai/tart](https://github.com/openai/tart/pull/1496) | Added `tart ls` as a shortcut for `tart list` | In review |
 | [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pull/8325) | Fix paywall content being clipped below a non-hero header | In review |
