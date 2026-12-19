@@ -22,15 +22,11 @@ Product Engineer | Senior Software Engineer (iOS, React Native, KMP) at MOVE | F
 
 ## Open source contributions
 
-Small, focused fixes to open-source projects. Newest first.
-
-| Project | What I changed | Status |
-|---|---|---|
-| [RevenueCat/purchases-js](https://github.com/RevenueCat/purchases-js/pull/1322) | A removed inline Stripe checkout no longer blocks later purchases | In review |
-| [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pull/8327) | Stop a crash when reading broken App Store receipts | In review |
-| [stripe/stripe-react-native](https://github.com/stripe/stripe-react-native/pull/2893) | Android 3D Secure `nextButton` styling now applies to the Next button | In review |
-| [openai/tart](https://github.com/openai/tart/pull/1496) | Added `tart ls` as a shortcut for `tart list` | In review |
-| [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pull/8325) | Fix paywall content being clipped below a non-hero header | In review |
+- [segmentio/analytics-swift](https://github.com/segmentio/analytics-swift/pulls?q=is%3Apr+author%3Azhiyao92)
+- [RevenueCat/purchases-js](https://github.com/RevenueCat/purchases-js/pulls?q=is%3Apr+author%3Azhiyao92)
+- [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios/pulls?q=is%3Apr+author%3Azhiyao92)
+- [stripe/stripe-react-native](https://github.com/stripe/stripe-react-native/pulls?q=is%3Apr+author%3Azhiyao92)
+- [openai/tart](https://github.com/openai/tart/pulls?q=is%3Apr+author%3Azhiyao92)
 
 ## Current projects
 
